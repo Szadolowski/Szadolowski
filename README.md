@@ -149,9 +149,9 @@ covering loans, leasing and multiplayer state synchronization.
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Szadolowski&show_icons=true&theme=github_dark&hide_border=true)
+<img width="49%" src="https://github-stats-extended.vercel.app/api?username=Szadolowski&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub Stats" />
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Szadolowski&layout=compact&theme=github_dark&hide_border=true)
+<img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Szadolowski&layout=compact&theme=github_dark&hide_border=true" alt="Top Languages" />
 
 </div>
 
