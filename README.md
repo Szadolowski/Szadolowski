@@ -1,128 +1,167 @@
-# RAFAŁ CURZYDŁO - Junior Frontend Developer
+
+<div align="center">
+
+# Rafał Curzydło
+
+### Infrastructure · Automation · Software Development
+
+*Building systems — from the interface to the infrastructure.*
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-5fe19b?style=for-the-badge&logo=vercel&logoColor=black)](https://itsmerafal.netlify.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rafalcurzydlo/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Szadolowski)
+
+</div>
 
 ---
 
-## 🌟 **About Me**
+## 01 / About me
 
-Hello! I'm **Rafał Curzydło**, a passionate Frontend Developer with a flair for creating intuitive, modern web applications. My coding journey began at the age of 14, and since then, I've built a solid foundation in **HTML**, **CSS**, and **JavaScript**, expanding into **React.js** and **TypeScript**.
+I'm an IT Systems Administrator with a background in
+software development, networking and infrastructure automation.
 
-I approach each project with the aim of combining aesthetic design with functional, seamless user experiences. Whether I'm working on a small personal project or a larger team-driven application, I enjoy finding efficient solutions to challenging problems.
+My professional experience includes maintaining business IT
+infrastructure, developing internal software, automating
+reporting processes and delivering commercial web projects.
 
-> "Development isn't just about writing code – it's about building experiences."
+I enjoy understanding the entire system — not only the
+application, but also the environment in which it operates.
 
----
-<!--
-## 🔭 **Currently Working On**
-
-- **[Company Website]**: Developing a corporate website for Laskopol Sp. z o.o. using Next.js and TailwindCSS.
-
----
--->
-## 🛠️ **Tech Stack**
-
-<!-- Odznaki dla wyraźnego podkreślenia umiejętności -->
-
-### Core Technologies
-
-![ReactJS](https://img.shields.io/badge/react-61DBFB?style=for-the-badge&logo=react&logoColor=white)
-![Next.js](https://img.shields.io/badge/next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![HTML](https://img.shields.io/badge/html5-e34f26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/css3-264de4?style=for-the-badge&logo=html5&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-F0DB4F?style=for-the-badge&logo=javascript&logoColor=white)
-![TailwindCss](https://img.shields.io/badge/TailwindCSS-lightblue?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![TypeScript](https://img.shields.io/badge/typescript-3178c6?style=for-the-badge&logo=typescript&logoColor=white)
-
-### Tools:
-
-![Git](https://img.shields.io/badge/Git-orange?style=for-the-badge&logo=git&logoColor=white)
-![NPM](https://img.shields.io/badge/npm-CC3534?style=for-the-badge&logo=npm&logoColor=white)
-![VSCode](https://img.shields.io/badge/VSCode-blue?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-
-### Backend (Basic Knowledge):
-
-![Node.JS](https://img.shields.io/badge/node.js-3C873A?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-blue?style=for-the-badge&logo=php&logoColor=white)
-![C++](https://img.shields.io/badge/C++-blue?style=for-the-badge&logo=cplusplus&logoColor=white)
-
-### Platforms:
-
-![Linux](https://img.shields.io/badge/Linux-orange?style=for-the-badge&logo=linux&logoColor=black)
-![Windows](https://img.shields.io/badge/Windows-blue?style=for-the-badge&logo=windows&logoColor=white)
-![MacOS](https://img.shields.io/badge/MacOS-lightgrey?style=for-the-badge&logo=apple&logoColor=white)
-
----
-<!--
-## 🧑‍💼 **EMPLOYMENT HISTORY**
-
-- **IT specialist, network administrator, programmer** (10.2024 - present)
-
-  _Laskopol Sp. z o.o., Poland, Limanowa_
-
-  - _Designing, administering, and configuring internet networks_
-  - _Analyzing data and managing databases_
-  - _Managing internal company systems_
-  - _Developing scripts and programs for business needs_
-  - _Servicing and repairing computers and hardware_
-
-- **Office internship** (05.2024 - 10.2024)
-
-  _GM PROJEKT, Poland, Limanowa_
-
-  - _Developing complex applications and scripts using ReactJS and TailwindCSS_
-  - _Analyzing data using spreadsheets and databases_
-  - _Diagnosing and repairing electronic devices and internet networks_
-
-- **Semi-Commercial Experience**
-  - _Building designs and web applications for non-commercial community projects_
-  - _Creating school projects based on HTML, JS, ReactJS and CSS_
-  - _Creating websites for personal needs for family and friends_
-
----
--->
-## 📚 **Education**
-
-- **Akademia Nauk Stosowanych, Nowy Sącz** (10.2024 - Present)
-
-  - Part-time Undergraduate Studies in Computer Science
-
-- **Zespół Szkół Technicznych i Ogólnokształcących im. Jana Pawła II, Limanowa**
-  - Technical High School in Information Technology
-  - Professional Qualifications:
-    - INF.02: Administration of Computer Systems and Networks
-    - INF.03: Website and Web Application Development
+```typescript
+const developer = {
+  name: "Rafał Curzydło",
+  location: "Poland",
+  currentRole: "IT Systems Administrator",
+  interests: [
+    "Software Development",
+    "IT Infrastructure",
+    "Automation",
+    "DevOps"
+  ],
+  education: "Applied Computer Science"
+};
+```
 
 ---
 
-## 🏆 **Certifications**
+## 02 / Technical stack
 
-### [IT Essentials by Cisco](https://www.credly.com/badges/50d5f35e-3d2e-4bf8-9e53-ef22c4c9972e/public_url)
+### Frontend
 
-![IT Essentials](https://images.credly.com/size/110x110/images/19e742ef-13be-4d26-87ed-ac8f5fd0643c/image.png)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Motion](https://img.shields.io/badge/Motion-171717?style=for-the-badge&logo=framer&logoColor=white)
 
-This certification from Cisco covers the fundamentals of IT, including the administration and operation of computer systems, networks, and security protocols. It reinforces my understanding of hardware, software, and troubleshooting.
+### Backend & databases
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![SQL Server](https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=for-the-badge)
+![REST API](https://img.shields.io/badge/REST_API-333333?style=for-the-badge)
+
+### Systems & infrastructure
+
+![Windows Server](https://img.shields.io/badge/Windows_Server-0078D4?style=for-the-badge&logo=windows&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Proxmox](https://img.shields.io/badge/Proxmox-E57000?style=for-the-badge&logo=proxmox&logoColor=white)
+![Hyper-V](https://img.shields.io/badge/Hyper--V-0078D4?style=for-the-badge)
+![Active Directory](https://img.shields.io/badge/Active_Directory-0078D4?style=for-the-badge)
+![Microsoft 365](https://img.shields.io/badge/Microsoft_365-D83B01?style=for-the-badge)
+![Veeam](https://img.shields.io/badge/Veeam-00B336?style=for-the-badge&logo=veeam&logoColor=white)
+
+### DevOps & automation
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
+
+### Networking
+
+![MikroTik](https://img.shields.io/badge/MikroTik-293239?style=for-the-badge&logo=mikrotik&logoColor=white)
+![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
+![Ubiquiti](https://img.shields.io/badge/UniFi-0559C9?style=for-the-badge&logo=ubiquiti&logoColor=white)
+![FortiGate](https://img.shields.io/badge/FortiGate-EE3124?style=for-the-badge)
 
 ---
 
-## 💡 **Personal Interests**
+## 03 / Professional experience
 
-Outside of programming, I'm passionate about:
+### IT Systems Administrator — Giewont HG
+`02.2026 — Present`
 
-- **Computer Networks**: Always exploring how systems communicate and interact.
-- **Graphic Design**: I love bringing visuals to life and integrating them into the web.
-- **Automotive**: A long-standing interest in cars and technology.
+- IT infrastructure across a group of companies
+- Windows Server, Active Directory and virtualization
+- Network administration, remote access and backup systems
+- Automation of administrative and business processes
+- Commercial web development
+
+### IT Specialist — Laskopol
+`10.2024 — 03.2026`
+
+- Administration of business IT infrastructure
+- Internal applications and reporting systems
+- SQL data aggregation and multithreaded report processing
+- Business process automation
 
 ---
 
-## 🌐 **Contact**
+## 04 / Selected projects
 
-- **E-mail**: [rafallcurzydlo.biz@gmail.com](mailto:rafallcurzydlo.biz@gmail.com)
-- **LinkedIn**: [rafalcurzydlo](https://www.linkedin.com/in/rafalcurzydlo)
+### Giewont Chemia
+
+Commercial website developed for an industrial business.
+
+**Stack:** Next.js, React, TypeScript
+
+[Live website](https://giewont-chemia.pl)
+
+### Its-me — Personal Portfolio
+
+My personal portfolio focused on software development,
+technical experience and infrastructure.
+
+**Stack:** Next.js, React, TypeScript, Tailwind CSS, Motion
+
+[Live website](https://itsmerafal.netlify.app/) |
+[Source code](https://github.com/Szadolowski/Its-me)
+
+### Farm Debt Manager
+
+Financial management modification for Farming Simulator 25,
+covering loans, leasing and multiplayer state synchronization.
+
+**Stack:** Lua, XML, GitHub Actions
+
+**Status:** Alpha / experimental
+
+[Source code](https://github.com/Szadolowski/FS25_FarmDebtManager)
 
 ---
 
-## 📊 **GitHub Stats**
+## 05 / GitHub activity
 
-![](https://github-readme-stats.vercel.app/api?username=Szadolowski&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Szadolowski&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Szadolowski&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-![Codewars](https://github.r2v.ch/codewars?user=Szadolowski&stroke=COLOR)
+<div align="center">
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Szadolowski&show_icons=true&theme=github_dark&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Szadolowski&layout=compact&theme=github_dark&hide_border=true)
+
+</div>
+
+---
+
+<div align="center">
+
+**From software to infrastructure.**
+
+[Portfolio](https://itsmerafal.netlify.app/) ·
+[LinkedIn](https://www.linkedin.com/in/rafalcurzydlo/)
+
+</div>
