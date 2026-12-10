@@ -132,6 +132,14 @@ technical experience and infrastructure.
 [Live website](https://itsmerafal.netlify.app/) |
 [Source code](https://github.com/Szadolowski/Its-me)
 
+### WorkFlow — Academic Full-Stack Project
+
+Workforce management application developed as a university project, with employee records, work time tracking, role-based access and business documents.
+
+**Stack:** Next.js, NestJS, TypeScript, PostgreSQL, Prisma, Docker, Nginx, MinIO
+
+[Source code](https://github.com/Szadolowski/WorkFlow)
+
 ### Farm Debt Manager
 
 Financial management modification for Farming Simulator 25,
@@ -149,11 +157,12 @@ covering loans, leasing and multiplayer state synchronization.
 
 <div align="center">
 
-<img width="49%" src="https://github-stats-extended.vercel.app/api?username=Szadolowski&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub Stats" />
-
-<img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Szadolowski&layout=compact&theme=github_dark&hide_border=true" alt="Top Languages" />
+<img width="49%" src="./assets/github-stats.svg" alt="GitHub overview" />
+<img width="49%" src="./assets/top-languages.svg" alt="Languages by code size" />
 
 </div>
+
+<sub>Public non-fork repositories only. Language shares reflect code size, not proficiency. Cards are refreshed daily by GitHub Actions.</sub>
 
 ---
 
